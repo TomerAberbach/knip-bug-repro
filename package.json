@@ -1,0 +1,10 @@
+{
+  "name": "knip-tsdown-repro",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "knip": "6.15.0",
+    "tsdown": "0.15.12"
+  }
+}
